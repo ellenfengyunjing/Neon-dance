@@ -1,0 +1,7 @@
+{
+  "name": "Neon Dance Battle",
+  "description": "A web-based motion sensing dance game using TensorFlow.js MoveNet.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
